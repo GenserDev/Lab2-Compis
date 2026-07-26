@@ -1,0 +1,8 @@
+configs
+program/__pycache__
+program/SimpleLangLexer.py
+program/SimpleLangParser.py
+program/SimpleLangVisitor.py
+program/SimpleLangListener.py
+program/*.tokens
+program/*.interp
