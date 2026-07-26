@@ -1,5 +1,9 @@
 # Laboratorio 2 - Compiladores
 
+## Video YT
+
+https://youtu.be/HDDoe67TSDQ 
+
 ## Clonar repositorio
 ```
 git clone https://github.com/GenserDev/Lab2-Compis.git
